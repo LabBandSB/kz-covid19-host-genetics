@@ -1,6 +1,6 @@
 # kz-covid19-host-genetics
 
-Supporting data and code for the manuscript
+Supporting data for the manuscript
 **"Host genetic risk factors associated with COVID-19 susceptibility, severity and post-COVID complications in Kazakhstani patients"**
 (Journal of Clinical Medicine, manuscript ID jcm-4684125).
 
